@@ -1,17 +1,18 @@
 <div align="center">
 
-# Kingshot Bot (v2.9) — Windows App &amp; 3-Hour Free Trial https://bestkingshotbot.com
+# Kingshot Bot (v2.9.9.8) — Windows App & 3-Hour Free Trial
 
 **Native Windows 10/11 (x64) automation app for Kingshot — no BlueStacks, LDPlayer, or Android emulator required.**  
 Includes a **3-Hour Free Trial (All 83 Modules Unlocked)**, **One-Click Gift Code Auto-Redemption**, and **Multi-Account Support** under 256 MB RAM.
 
 [![Website](https://img.shields.io/badge/Website-bestkingshotbot.com-d4a843?style=for-the-badge)](https://bestkingshotbot.com/)
 [![Free Trial](https://img.shields.io/badge/Free%20Trial-3%20Hours%20(No%20Card)-8957e5?style=for-the-badge)](https://bestkingshotbot.com/download)
-[![Gift Codes](https://img.shields.io/badge/Gift%20Codes-Auto%20Redeem%20Guide-e67e22?style=for-the-badge)](https://bestkingshotbot.com/gift-code-bot)
+[![Hero Tier List](https://img.shields.io/badge/Hero%20Tier%20List-Gen%201--9-f39c12?style=for-the-badge)](https://bestkingshotbot.com/hero-tier-list)
+[![Gift Codes](https://img.shields.io/badge/Gift%20Codes-Active%20Codes-e67e22?style=for-the-badge)](https://bestkingshotbot.com/gift-codes)
 [![YouTube](https://img.shields.io/badge/YouTube-%40bestkingshotbot-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@bestkingshotbot)
-[![Modules](https://img.shields.io/badge/Modules-83%20Unlocked-2ea44f?style=for-the-badge)](https://bestkingshotbot.com/#modules)
+[![TikTok](https://img.shields.io/badge/TikTok-%40kingshotbot-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@kingshotbot)
 
-[Official Website](https://bestkingshotbot.com/) · [Download v2.8](https://bestkingshotbot.com/download) · [Auto Gift Code Redeem](https://bestkingshotbot.com/gift-code-bot) · [Setup Guide](https://bestkingshotbot.com/setup) · [Changelog](https://bestkingshotbot.com/changelog) · [YouTube](https://www.youtube.com/@bestkingshotbot) · [Support](https://bestkingshotbot.com/support)
+[Official Website](https://bestkingshotbot.com/) · [Download v2.9.9.8](https://bestkingshotbot.com/download) · [Guides](https://bestkingshotbot.com/guides) · [Hero Tier List](https://bestkingshotbot.com/hero-tier-list) · [Active Gift Codes](https://bestkingshotbot.com/gift-codes) · [Bot Comparison](https://bestkingshotbot.com/kingshot-bot-comparison) · [Setup Guide](https://bestkingshotbot.com/setup) · [Changelog](https://bestkingshotbot.com/changelog) · [Support](https://bestkingshotbot.com/support)
 
 Languages: [English](https://bestkingshotbot.com/) · [Deutsch](https://bestkingshotbot.com/de/) · [Türkçe](https://bestkingshotbot.com/tr/)
 
@@ -24,10 +25,10 @@ Languages: [English](https://bestkingshotbot.com/) · [Deutsch](https://bestking
 **Kingshot Bot** is a lightweight, emulatorless desktop automation app for **Kingshot** running directly on **Windows 10 / Windows 11 (x64)** via a direct headless protocol. By removing Android emulators, it keeps GPU usage at `0% GPU` and memory under **256 MB RAM per session** — ideal for standard PCs and 24/7 Windows VPS/VDS hosts.
 
 > [!TIP]
-> **Try All 83 Modules Free (3 Hours Active Time):** Download `Bestkingshotbot v2.8.exe` at [bestkingshotbot.com/download](https://bestkingshotbot.com/download) — no credit card required, and the trial timer counts only while logged in.
+> **Try All 83 Modules Free (3 Hours Active Time):** Download `Bestkingshotbot v2.9.9.8.exe` at [bestkingshotbot.com/download](https://bestkingshotbot.com/download) — no credit card required, and the trial timer counts only while logged in.
 
 > [!NOTE]
-> This repository hosts official documentation, release notes, and interface previews. Verified Windows installers (`Bestkingshotbot v2.8.exe`) and license management are served at [bestkingshotbot.com/download](https://bestkingshotbot.com/download).
+> This repository hosts official documentation, release notes, and interface previews. Verified Windows installers (`Bestkingshotbot v2.9.9.8.exe`) and license management are served at [bestkingshotbot.com/download](https://bestkingshotbot.com/download).
 
 ---
 
@@ -87,8 +88,11 @@ Languages: [English](https://bestkingshotbot.com/) · [Deutsch](https://bestking
 
 ---
 
-## Feature Guides
+## Kingshot Guides & Resources
 
+- [**Kingshot Hero Tier List (Gen 1–9)**](https://bestkingshotbot.com/hero-tier-list) — Interactive S–D rankings, filters, exclusive gear stats & skills for all 37 heroes.
+- [**Active Kingshot Gift Codes**](https://bestkingshotbot.com/gift-codes) — Working codes with one-click copy, rewards & auto-redeem info.
+- [**No-Emulator vs. BlueStacks / LDPlayer vs. Cloud Bots**](https://bestkingshotbot.com/kingshot-bot-comparison) — Technical comparison on RAM, GPU, privacy & VPS cost.
 - [**Auto Gift Code Redeem Guide**](https://bestkingshotbot.com/gift-code-bot) — One-click **Redeem Gift Code** across multiple characters with automatic validation.
 - [**Bear Trap & Bear Hunt Automation**](https://bestkingshotbot.com/bear-trap-bot) — 33 rally controls, squad presets, hero priorities, troop ratios, and buff mode.
 - [**Auto Gather & Farm Automation**](https://bestkingshotbot.com/auto-gather-bot) — Multi-march gathering, mining, town queues, bank interest, and troop training.
@@ -104,10 +108,9 @@ Languages: [English](https://bestkingshotbot.com/) · [Deutsch](https://bestking
 - **Resources:** `0% GPU`, under `256 MB RAM` per active session
 - **Free Trial:** **3 hours** of active runtime per PC (all 83 modules unlocked; timer counts only while logged in)
 
-Official Download: **[https://bestkingshotbot.com/download](https://bestkingshotbot.com/download)** · YouTube: **[youtube.com/@bestkingshotbot](https://www.youtube.com/@bestkingshotbot)**
+Official Download: **[https://bestkingshotbot.com/download](https://bestkingshotbot.com/download)** · YouTube: **[youtube.com/@bestkingshotbot](https://www.youtube.com/@bestkingshotbot)** · TikTok: **[tiktok.com/@kingshotbot](https://www.tiktok.com/@kingshotbot)**
 
 ---
-
 
 <img src="https://bestkingshotbot.com/img/dashboard-obsidian.webp?v=2" alt="Best Kingshot Bot — Obsidian Gold Windows Dashboard" width="100%" />
 
