@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://bestkingshotbot.com/img/dashboard-obsidian.webp?v=2" alt="Best Kingshot Bot — Obsidian Gold Windows Dashboard" width="100%" />
-
-# Kingshot Bot (v2.9) — Windows App &amp; 3-Hour Free Trial
+# Kingshot Bot (v2.9) — Windows App &amp; 3-Hour Free Trial https://bestkingshotbot.com
 
 **Native Windows 10/11 (x64) automation app for Kingshot — no BlueStacks, LDPlayer, or Android emulator required.**  
 Includes a **3-Hour Free Trial (All 83 Modules Unlocked)**, **One-Click Gift Code Auto-Redemption**, and **Multi-Account Support** under 256 MB RAM.
@@ -109,6 +107,9 @@ Languages: [English](https://bestkingshotbot.com/) · [Deutsch](https://bestking
 Official Download: **[https://bestkingshotbot.com/download](https://bestkingshotbot.com/download)** · YouTube: **[youtube.com/@bestkingshotbot](https://www.youtube.com/@bestkingshotbot)**
 
 ---
+
+
+<img src="https://bestkingshotbot.com/img/dashboard-obsidian.webp?v=2" alt="Best Kingshot Bot — Obsidian Gold Windows Dashboard" width="100%" />
 
 ## Disclaimer
 
