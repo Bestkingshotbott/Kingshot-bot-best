@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Best Kingshot Bot — Official GitHub Hub &amp; Free Trial</title>
+  <meta name="description" content="Official GitHub Pages hub for Best Kingshot Bot: emulatorless Windows 10/11 Kingshot automation with 83 modules, 250+ tasks, per-account SOCKS5 proxy, and a 3-hour active free trial.">
+  <link rel="canonical" href="https://bestkingshotbott.github.io/Kingshot-bot-best/">
+  <link rel="icon" type="image/png" sizes="96x96" href="https://bestkingshotbot.com/img/favicon-96.png?v=3">
+  <link rel="icon" type="image/png" sizes="48x48" href="https://bestkingshotbot.com/img/favicon-48.png?v=3">
+  <link rel="apple-touch-icon" sizes="192x192" href="https://bestkingshotbot.com/img/favicon-192.png?v=3">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Best Kingshot Bot">
+  <meta property="og:title" content="Best Kingshot Bot — Official GitHub Hub &amp; Free Trial">
+  <meta property="og:description" content="Emulatorless Windows desktop automation for Kingshot. 0% GPU, under 256 MB RAM per session, 83 modules, and a 3-hour active free trial.">
+  <meta property="og:url" content="https://bestkingshotbott.github.io/Kingshot-bot-best/">
+  <meta property="og:image" content="https://bestkingshotbott.github.io/Kingshot-bot-best/assets/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Best Kingshot Bot — Official GitHub Hub &amp; Free Trial">
+  <meta name="twitter:description" content="Emulatorless Windows Kingshot automation — 83 modules, 250+ tasks, 0% GPU, 3-hour active free trial.">
+  <meta name="twitter:image" content="https://bestkingshotbott.github.io/Kingshot-bot-best/assets/og-cover.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Best Kingshot Bot — Official GitHub Hub",
+    "url": "https://bestkingshotbott.github.io/Kingshot-bot-best/",
+    "description": "Official GitHub documentation and visual overview hub for Best Kingshot Bot on Windows 10/11.",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Best Kingshot Bot",
+      "url": "https://bestkingshotbot.com/"
+    },
+    "mainEntity": {
+      "@type": "SoftwareApplication",
+      "name": "Best Kingshot Bot",
+      "operatingSystem": "Windows 10, Windows 11 (x64)",
+      "applicationCategory": "GameApplication",
+      "softwareVersion": "3.0",
+      "url": "https://bestkingshotbot.com/",
+      "downloadUrl": "https://bestkingshotbot.com/download",
+      "sameAs": [
+        "https://github.com/Bestkingshotbott/Kingshot-bot-best",
+        "https://www.youtube.com/@bestkingshotbot",
+        "https://www.tiktok.com/@kingshotbot"
+      ]
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #070604;
+      --bg-2: #120f0a;
+      --surface: rgba(22, 18, 12, 0.88);
+      --surface-strong: rgba(30, 24, 16, 0.96);
+      --line: rgba(255, 255, 255, 0.09);
+      --line-strong: rgba(255, 255, 255, 0.18);
+      --gold: #f2c14e;
+      --gold-strong: #ffd266;
+      --gold-dim: rgba(242, 193, 78, 0.14);
+      --amber-dim: rgba(217, 155, 38, 0.16);
+      --mint: #4ade80;
+      --mint-dim: rgba(74, 222, 128, 0.12);
+      --text: #f7f4fb;
+      --muted: #c2b8a8;
+      --muted-2: #938876;
+      --radius: 16px;
+      --shadow: 0 24px 70px -20px rgba(0, 0, 0, 0.85);
+    }
+
+    * { box-sizing: border-box; }
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color-scheme: dark;
+    }
+    body {
+      margin: 0;
+      font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
+      color: var(--text);
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(1050px 560px at 88% -8%, var(--amber-dim), transparent 62%),
+        radial-gradient(860px 500px at 6% 16%, rgba(242, 193, 78, 0.08), transparent 60%);
+      background-repeat: no-repeat;
+      background-size: 100% 920px;
+      line-height: 1.55;
+      overflow-x: clip;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; height: auto; }
+    :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+
+    .skip {
+      position: absolute;
+      left: -9999px;
+      top: 8px;
+      background: var(--gold);
+      color: #120d05;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-weight: 700;
+      z-index: 99;
+    }
+    .skip:focus { left: 12px; }
+
+    .wrap {
+      width: min(1140px, calc(100% - 32px));
+      margin-inline: auto;
+    }
+
+    /* Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(7, 6, 4, 0.82);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 68px;
+      padding: 10px 0;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      font-size: 15px;
+      white-space: nowrap;
+    }
+    .brand img {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      flex: 0 0 auto;
+    }
+    .brand b { color: var(--gold); }
+    .ver-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--gold-strong);
+      background: var(--gold-dim);
+      border: 1px solid rgba(242, 193, 78, 0.34);
+      letter-spacing: 0.02em;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .nav a:hover { color: var(--text); }
+    .nav .nav-cta {
+      padding: 8px 14px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-strong));
+      color: #161006;
+      font-weight: 700;
+    }
+    .nav .nav-cta:hover { filter: brightness(1.06); color: #161006; }
+
+    /* Hero */
+    .hero { padding: 64px 0 40px; }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+      gap: 36px;
+      align-items: center;
+    }
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 14px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--mint);
+      box-shadow: 0 0 0 4px var(--mint-dim);
+    }
+    h1 {
+      margin: 0 0 16px;
+      font-size: clamp(32px, 4.4vw, 50px);
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+    }
+    h1 span { color: var(--gold); }
+    .lead {
+      margin: 0 0 26px;
+      font-size: 16.5px;
+      color: var(--muted);
+      max-width: 58ch;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 14.5px;
+      border: 1px solid transparent;
+      transition: transform 0.15s ease, border-color 0.15s ease, filter 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold), var(--gold-strong));
+      color: #161006;
+      box-shadow: 0 10px 28px -10px rgba(242, 193, 78, 0.55);
+    }
+    .btn-gold:hover { filter: brightness(1.06); }
+    .btn-ghost {
+      background: var(--surface);
+      border-color: var(--line-strong);
+      color: var(--text);
+    }
+    .btn-ghost:hover { border-color: rgba(242, 193, 78, 0.55); }
+
+    .langs {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--muted-2);
+    }
+    .langs a {
+      color: var(--muted);
+      padding: 3px 9px;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.02);
+    }
+    .langs a:hover { color: var(--gold-strong); border-color: rgba(242, 193, 78, 0.4); }
+
+    .hero-frame {
+      background: var(--surface-strong);
+      border: 1px solid var(--line-strong);
+      border-radius: 18px;
+      padding: 10px;
+      box-shadow: var(--shadow);
+    }
+    .hero-frame img {
+      width: 100%;
+      border-radius: 11px;
+      border: 1px solid var(--line);
+    }
+    .hero-caption {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 6px 4px;
+      font-size: 12.5px;
+      color: var(--muted-2);
+    }
+    .badge-ok {
+      color: var(--mint);
+      background: var(--mint-dim);
+      border: 1px solid rgba(74, 222, 128, 0.28);
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 11.5px;
+      white-space: nowrap;
+    }
+
+    /* Stats strip */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin: 12px 0 56px;
+    }
+    .stat {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+    }
+    .stat strong {
+      display: block;
+      font-size: 24px;
+      line-height: 1.15;
+      color: var(--gold-strong);
+      margin-bottom: 4px;
+    }
+    .stat span { font-size: 13px; color: var(--muted); }
+
+    /* Sections */
+    section.block { padding: 36px 0; }
+    .sec-head { margin-bottom: 22px; }
+    .sec-head h2 {
+      margin: 0 0 8px;
+      font-size: clamp(24px, 3vw, 32px);
+      letter-spacing: -0.015em;
+    }
+    .sec-head p { margin: 0; color: var(--muted); max-width: 68ch; }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 20px;
+      transition: border-color 0.16s ease, transform 0.16s ease;
+    }
+    .card:hover { border-color: rgba(242, 193, 78, 0.36); }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 16.5px;
+      color: var(--text);
+    }
+    .card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    /* Gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .shot {
+      margin: 0;
+      background: var(--surface-strong);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: border-color 0.16s ease, transform 0.16s ease;
+    }
+    .shot:hover {
+      border-color: rgba(242, 193, 78, 0.42);
+      transform: translateY(-2px);
+    }
+    .shot img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      border-bottom: 1px solid var(--line);
+    }
+    .shot figcaption {
+      padding: 14px 16px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .shot figcaption strong {
+      display: block;
+      color: var(--text);
+      font-size: 15px;
+      margin-bottom: 3px;
+    }
+
+    /* Links hub */
+    .links-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .link-card {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 16px 18px;
+      transition: border-color 0.16s ease, transform 0.16s ease;
+    }
+    .link-card:hover {
+      border-color: rgba(242, 193, 78, 0.5);
+      transform: translateY(-2px);
+    }
+    .link-card strong {
+      color: var(--gold-strong);
+      font-size: 15px;
+    }
+    .link-card span {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    /* CTA box */
+    .cta-box {
+      margin: 28px 0 12px;
+      padding: 30px 28px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, rgba(242, 193, 78, 0.12), rgba(22, 18, 12, 0.94) 55%);
+      border: 1px solid rgba(242, 193, 78, 0.34);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .cta-box h2 { margin: 0 0 6px; font-size: 24px; }
+    .cta-box p { margin: 0; color: var(--muted); max-width: 58ch; font-size: 14.5px; }
+
+    /* Footer */
+    footer {
+      margin-top: 40px;
+      border-top: 1px solid var(--line);
+      padding: 26px 0 36px;
+      font-size: 13.5px;
+      color: var(--muted-2);
+    }
+    .foot-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .foot-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .foot-links a:hover { color: var(--gold-strong); }
+
+    @media (max-width: 960px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .links-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      .hero { padding: 40px 0 28px; }
+      .nav a:not(.nav-cta) { display: none; }
+      .grid-3, .gallery, .links-grid { grid-template-columns: 1fr; }
+      .cta-box { padding: 22px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="https://bestkingshotbot.com/">
+        <img src="https://bestkingshotbot.com/img/logo-icon.png?v=1" alt="Best Kingshot Bot logo" width="34" height="34">
+        <span>BEST <b>KINGSHOT</b> BOT</span>
+        <span class="ver-pill" data-ver>v3.0</span>
+      </a>
+      <nav class="nav" aria-label="Primary links">
+        <a href="https://bestkingshotbot.com/">Official Site</a>
+        <a href="https://bestkingshotbot.com/guides">Guides</a>
+        <a href="https://bestkingshotbot.com/kingshot-bot-comparison">Comparison</a>
+        <a href="https://github.com/Bestkingshotbott/Kingshot-bot-best">GitHub Repo</a>
+        <a class="nav-cta" href="https://bestkingshotbot.com/download">Free Trial</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="kicker"><span class="dot" aria-hidden="true"></span> Official GitHub Project Hub · Windows 10/11 (x64)</p>
+          <h1>Emulatorless <span>Kingshot Bot</span> Project Hub</h1>
+          <p class="lead">
+            Documentation, live interface previews, and verified release links for Best Kingshot Bot — a native Windows desktop client that runs directly over the game protocol with zero Android emulators.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-gold" href="https://bestkingshotbot.com/download">Download <span data-ver>v3.0</span> · Free Trial</a>
+            <a class="btn btn-ghost" href="https://bestkingshotbot.com/">Visit bestkingshotbot.com</a>
+            <a class="btn btn-ghost" href="https://github.com/Bestkingshotbott/Kingshot-bot-best">GitHub Source Hub</a>
+          </div>
+          <div class="langs">
+            <span>Official site languages:</span>
+            <a href="https://bestkingshotbot.com/">English</a>
+            <a href="https://bestkingshotbot.com/de/">Deutsch</a>
+            <a href="https://bestkingshotbot.com/tr/">Türkçe</a>
+          </div>
+        </div>
+
+        <div class="hero-frame">
+          <a href="assets/dashboard.jpg" target="_blank" rel="noopener" title="Open full-size dashboard preview">
+            <img src="assets/dashboard.jpg" alt="Best Kingshot Bot Windows dashboard interface" width="1280" height="720">
+          </a>
+          <div class="hero-caption">
+            <span>Native Windows Desktop Client · Multi-Account Dashboard</span>
+            <span class="badge-ok">3-Hour Active Trial</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" aria-label="Key technical metrics">
+      <div class="stats">
+        <div class="stat">
+          <strong>0% GPU</strong>
+          <span>No BlueStacks, LDPlayer, or VM needed</span>
+        </div>
+        <div class="stat">
+          <strong>&lt; 256 MB</strong>
+          <span>Typical RAM footprint per account</span>
+        </div>
+        <div class="stat">
+          <strong>83 Modules</strong>
+          <span>250+ automated city, rally &amp; event tasks</span>
+        </div>
+        <div class="stat">
+          <strong>3 Hours Free</strong>
+          <span>Active trial time, no card required</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Architecture &amp; Core Capabilities</h2>
+          <p>Built for low-overhead 24/7 PCs and budget Windows VPS hosts without video rendering or emulator instability.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Direct Protocol Execution</h3>
+            <p>Connects cleanly without Android virtualization, keeping CPU load low and GPU usage at zero even across multiple accounts.</p>
+          </article>
+          <article class="card">
+            <h3>Per-Account Isolation</h3>
+            <p>Dedicated SOCKS5 proxy support and per-account device profiles keep every farm or main account cleanly separated.</p>
+          </article>
+          <article class="card">
+            <h3>Bear Trap &amp; Auto Gather</h3>
+            <p>33 Bear Trap rally controls, hero priority rules, multi-march resource gathering, bank deposits, and troop training queues.</p>
+          </article>
+          <article class="card">
+            <h3>Bulk Gift Code Redemption</h3>
+            <p>Validate and claim active Kingshot gift codes across all configured accounts in one click directly from the main panel.</p>
+          </article>
+          <article class="card">
+            <h3>Local DPAPI Credential Storage</h3>
+            <p>Account tokens, proxy settings, and Telegram bot keys remain encrypted locally on your own Windows machine.</p>
+          </article>
+          <article class="card">
+            <h3>14 UI Languages &amp; Telegram Alerts</h3>
+            <p>Color-coded activity console, live Telegram notifications, and continuous updates aligned with new Kingshot patches.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Interface Previews</h2>
+          <p>Click any screenshot to inspect the full-resolution capture from the Windows desktop app.</p>
+        </div>
+        <div class="gallery">
+          <figure class="shot">
+            <a href="assets/bearhunt.jpg" target="_blank" rel="noopener">
+              <img src="assets/bearhunt.jpg" alt="Bear Trap and Bear Hunt automation panel" loading="lazy">
+            </a>
+            <figcaption>
+              <strong>Bear Trap &amp; Rally Automation</strong>
+              Hero priorities, troop ratio controls, buff timing, and automatic rally joins.
+            </figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="assets/gather.jpg" target="_blank" rel="noopener">
+              <img src="assets/gather.jpg" alt="Auto Gather and multi-march resource routing panel" loading="lazy">
+            </a>
+            <figcaption>
+              <strong>Multi-March Auto Gather</strong>
+              Resource-type routing, tile level filters, recall rules, and automated warehouse management.
+            </figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="assets/accounts.jpg" target="_blank" rel="noopener">
+              <img src="assets/accounts.jpg" alt="Multi-account and SOCKS5 proxy manager" loading="lazy">
+            </a>
+            <figcaption>
+              <strong>Multi-Account &amp; Proxy Manager</strong>
+              Manage multiple accounts from one window with isolated SOCKS5 proxies and quick toggles.
+            </figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="assets/events.jpg" target="_blank" rel="noopener">
+              <img src="assets/events.jpg" alt="Events, milestones, and gift codes automation panel" loading="lazy">
+            </a>
+            <figcaption>
+              <strong>Events, Milestones &amp; Gift Codes</strong>
+              Automated daily tasks, seasonal event tabs, Hero Roulette milestones, and gift code claims.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Official Pages &amp; Kingshot Guides</h2>
+          <p>Verified installers, SHA-256 checksums, release history, and updated game guides are hosted on the official website.</p>
+        </div>
+        <div class="links-grid">
+          <a class="link-card" href="https://bestkingshotbot.com/download">
+            <strong>Download &amp; SHA-256</strong>
+            <span>Verified Windows installer (<span data-ver>v3.0</span>) and integrity checksum.</span>
+          </a>
+          <a class="link-card" href="https://bestkingshotbot.com/kingshot-bot-comparison">
+            <strong>Bot Comparison</strong>
+            <span>Compare native Windows bots, emulator macros, and cloud services.</span>
+          </a>
+          <a class="link-card" href="https://bestkingshotbot.com/hero-tier-list">
+            <strong>Hero Tier List (Gen 1–9)</strong>
+            <span>Interactive Kingshot hero rankings filterable by tier and generation.</span>
+          </a>
+          <a class="link-card" href="https://bestkingshotbot.com/gift-codes">
+            <strong>Active Gift Codes</strong>
+            <span>Updated Kingshot gift codes and auto-redemption instructions.</span>
+          </a>
+          <a class="link-card" href="https://bestkingshotbot.com/setup">
+            <strong>Setup Guide</strong>
+            <span>Step-by-step installation, proxy setup, and account onboarding.</span>
+          </a>
+          <a class="link-card" href="https://bestkingshotbot.com/changelog">
+            <strong>Version Changelog</strong>
+            <span>Complete release timeline with anti-ban and game-patch updates.</span>
+          </a>
+          <a class="link-card" href="https://bestkingshotbot.com/guides">
+            <strong>All Kingshot Guides</strong>
+            <span>Bear Trap, Auto Gather, VPS setup, and multi-account strategy guides.</span>
+          </a>
+          <a class="link-card" href="https://bestkingshotbot.com/support">
+            <strong>Support &amp; FAQ</strong>
+            <span>Direct help desk, account recovery info, and troubleshooting.</span>
+          </a>
+        </div>
+
+        <div class="cta-box">
+          <div>
+            <h2>Ready to Test All 83 Modules Free?</h2>
+            <p>Start your 3-hour active free trial on Windows 10/11 — the timer only counts while you are logged in.</p>
+          </div>
+          <div class="cta-row" style="margin:0;">
+            <a class="btn btn-gold" href="https://bestkingshotbot.com/download">Get Free Trial (<span data-ver>v3.0</span>)</a>
+            <a class="btn btn-ghost" href="https://github.com/Bestkingshotbott/Kingshot-bot-best">Open GitHub Repo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-inner">
+      <span>Best Kingshot Bot · <span data-ver>v3.0</span> · Official GitHub Pages Hub</span>
+      <div class="foot-links">
+        <a href="https://bestkingshotbot.com/">bestkingshotbot.com</a>
+        <a href="https://github.com/Bestkingshotbott/Kingshot-bot-best">GitHub</a>
+        <a href="https://www.youtube.com/@bestkingshotbot">YouTube</a>
+        <a href="https://www.tiktok.com/@kingshotbot">TikTok</a>
+        <a href="https://bestkingshotbot.com/privacy">Privacy</a>
+        <a href="https://bestkingshotbot.com/terms">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var API = "https://bestkingshotbot-license.wraithbtbot-auth.workers.dev/api/version";
+      var SAFE = /^v?\d+(?:\.\d+){0,3}(?:-[a-z0-9._-]+)?$/i;
+      fetch(API, { cache: "no-store" })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (d) {
+          if (!d || !d.ok || typeof d.latestVersion !== "string") return;
+          var raw = d.latestVersion.trim();
+          if (!SAFE.test(raw)) return;
+          var ver = /^v/i.test(raw) ? raw : "v" + raw;
+          document.querySelectorAll("[data-ver]").forEach(function (el) { el.textContent = ver; });
+        })
+        .catch(function () {});
+    })();
+  </script>
+</body>
+</html>
