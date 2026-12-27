@@ -2,6 +2,7 @@
 
 # Kingshot Bot (v3.2) — Windows App & 3-Hour Free Trial
 https://bestkingshotbot.com
+
 https://stats.bestkingshotbot.com
 
 **Native Windows 10/11 (x64) automation app for Kingshot — no BlueStacks, LDPlayer, or Android emulator required.**  
