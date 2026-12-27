@@ -31,7 +31,7 @@ Languages: [English](https://bestkingshotbot.com/) · [Deutsch](https://bestking
 > **Try All 83 Modules Free (3 Hours Active Time):** Download `Bestkingshotbot v3.2.exe` at [bestkingshotbot.com/download](https://bestkingshotbot.com/download) — no credit card required, and the trial timer counts only while logged in.
 
 > [!NOTE]
-> This repository hosts official documentation, release notes, and interface previews. Verified Windows installers (`Bestkingshotbot v2.9.9.8.exe`) and license management are served at [bestkingshotbot.com/download](https://bestkingshotbot.com/download).
+> This repository hosts official documentation, release notes, and interface previews. Verified Windows installers (`Bestkingshotbot v3.2.exe`) and license management are served at [bestkingshotbot.com/download](https://bestkingshotbot.com/download).
 
 ---
 
