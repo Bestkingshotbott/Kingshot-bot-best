@@ -15,7 +15,7 @@ Includes a **3-Hour Free Trial (All 83 Modules Unlocked)**, **One-Click Gift Cod
 [![YouTube](https://img.shields.io/badge/YouTube-%40bestkingshotbot-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@bestkingshotbot)
 [![TikTok](https://img.shields.io/badge/TikTok-%40kingshotbot-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@kingshotbot)
 
-[Official Website](https://bestkingshotbot.com/) · [Download v2.9.9.8](https://bestkingshotbot.com/download) · [Guides](https://bestkingshotbot.com/guides) · [Hero Tier List](https://bestkingshotbot.com/hero-tier-list) · [Active Gift Codes](https://bestkingshotbot.com/gift-codes) · [Bot Comparison](https://bestkingshotbot.com/kingshot-bot-comparison) · [Setup Guide](https://bestkingshotbot.com/setup) · [Changelog](https://bestkingshotbot.com/changelog) · [Support](https://bestkingshotbot.com/support)
+[Official Website](https://bestkingshotbot.com/) · [Download v3.2](https://bestkingshotbot.com/download) · [Guides](https://bestkingshotbot.com/guides) · [Hero Tier List](https://bestkingshotbot.com/hero-tier-list) · [Active Gift Codes](https://bestkingshotbot.com/gift-codes) · [Bot Comparison](https://bestkingshotbot.com/kingshot-bot-comparison) · [Setup Guide](https://bestkingshotbot.com/setup) · [Changelog](https://bestkingshotbot.com/changelog) · [Support](https://bestkingshotbot.com/support)
 
 Languages: [English](https://bestkingshotbot.com/) · [Deutsch](https://bestkingshotbot.com/de/) · [Türkçe](https://bestkingshotbot.com/tr/)
 
