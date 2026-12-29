@@ -1,6 +1,6 @@
 <div align="center">
 
-# Kingshot Bot (v3.2) — Windows App & 3-Hour Free Trial
+# Kingshot Bot — 3-Hour Free Trial
 https://bestkingshotbot.com
 
 https://stats.bestkingshotbot.com
