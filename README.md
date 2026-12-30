@@ -6,7 +6,7 @@ https://bestkingshotbot.com
 https://stats.bestkingshotbot.com
 
 **Native Windows 10/11 (x64) automation app for Kingshot — no BlueStacks, LDPlayer, or Android emulator required.**  
-Includes a **3-Hour Free Trial (All 83 Modules Unlocked)**, **One-Click Gift Code Auto-Redemption**, and **Multi-Account Support** under 256 MB RAM.
+Includes a **3-Hour Free Trial (All 250+ Tasks Unlocked)**, **One-Click Gift Code Auto-Redemption**, and **Multi-Account Support** under 256 MB RAM.
 
 [![Website](https://img.shields.io/badge/Website-bestkingshotbot.com-d4a843?style=for-the-badge)](https://bestkingshotbot.com/)
 [![Free Trial](https://img.shields.io/badge/Free%20Trial-3%20Hours%20(No%20Card)-8957e5?style=for-the-badge)](https://bestkingshotbot.com/download)
