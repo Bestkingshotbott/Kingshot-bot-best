@@ -36,10 +36,11 @@
       "name": "Best Kingshot Bot",
       "operatingSystem": "Windows 10, Windows 11 (x64)",
       "applicationCategory": "GameApplication",
-      "softwareVersion": "3.0",
+      "softwareVersion": "3.40",
       "url": "https://bestkingshotbot.com/",
       "downloadUrl": "https://bestkingshotbot.com/download",
       "sameAs": [
+        "https://stats.bestkingshotbot.com/",
         "https://github.com/Bestkingshotbott/Kingshot-bot-best",
         "https://www.youtube.com/@bestkingshotbot",
         "https://www.tiktok.com/@kingshotbot"
@@ -453,16 +454,79 @@
     }
     .foot-links a:hover { color: var(--gold-strong); }
 
+    .stats-widget { margin-top: 22px; max-width: 560px; }
+    .stats-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      margin-bottom: 8px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-strong);
+    }
+    .stats-label::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--mint);
+      box-shadow: 0 0 0 3px var(--mint-dim);
+    }
+    .kr-card {
+      display: block;
+      padding: 20px 22px 19px;
+      border-radius: 22px;
+      background: linear-gradient(155deg, rgba(24, 13, 24, 0.94), rgba(38, 22, 34, 0.92));
+      border: 1px solid rgba(232, 192, 125, 0.24);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.36);
+      transition: border-color 0.18s ease, transform 0.18s ease;
+    }
+    .kr-card:hover { border-color: rgba(232, 192, 125, 0.52); transform: translateY(-2px); }
+    .kr-card img { width: 100%; height: auto; border-radius: 20px; display: block; }
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .tool-card {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 18px;
+      transition: border-color 0.16s ease, transform 0.16s ease;
+    }
+    .tool-card:hover { border-color: rgba(74, 222, 128, 0.45); transform: translateY(-2px); }
+    .tool-badge {
+      align-self: flex-start;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--mint);
+      background: var(--mint-dim);
+      border: 1px solid rgba(74, 222, 128, 0.26);
+    }
+    .tool-card strong { color: #fff; font-size: 15.5px; }
+    .tool-card p { margin: 0; font-size: 13.5px; color: var(--muted); }
+    .tool-card span.tool-go { margin-top: auto; font-size: 13px; font-weight: 700; color: var(--gold); }
+
     @media (max-width: 960px) {
       .hero-grid { grid-template-columns: 1fr; }
       .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .grid-3, .tools-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .links-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     @media (max-width: 640px) {
       .hero { padding: 40px 0 28px; }
       .nav a:not(.nav-cta) { display: none; }
-      .grid-3, .gallery, .links-grid { grid-template-columns: 1fr; }
+      .grid-3, .tools-grid, .gallery, .links-grid { grid-template-columns: 1fr; }
       .cta-box { padding: 22px 20px; }
     }
   </style>
@@ -475,11 +539,12 @@
       <a class="brand" href="https://bestkingshotbot.com/">
         <img src="https://bestkingshotbot.com/img/logo-icon.png?v=1" alt="Best Kingshot Bot logo" width="34" height="34">
         <span>BEST <b>KINGSHOT</b> BOT</span>
-        <span class="ver-pill" data-ver>v3.0</span>
+        <span class="ver-pill" data-ver>v3.40</span>
       </a>
       <nav class="nav" aria-label="Primary links">
         <a href="https://bestkingshotbot.com/">Official Site</a>
-        <a href="https://bestkingshotbot.com/guides">Guides</a>
+        <a href="https://stats.bestkingshotbot.com/">Free Stats</a>
+        <a href="https://bestkingshotbot.com/guides">Tools &amp; Guides</a>
         <a href="https://bestkingshotbot.com/kingshot-bot-comparison">Comparison</a>
         <a href="https://github.com/Bestkingshotbott/Kingshot-bot-best">GitHub Repo</a>
         <a class="nav-cta" href="https://bestkingshotbot.com/download">Free Trial</a>
@@ -497,15 +562,21 @@
             Documentation, live interface previews, and verified release links for Best Kingshot Bot — a native Windows desktop client that runs directly over the game protocol with zero Android emulators.
           </p>
           <div class="cta-row">
-            <a class="btn btn-gold" href="https://bestkingshotbot.com/download">Download <span data-ver>v3.0</span> · Free Trial</a>
-            <a class="btn btn-ghost" href="https://bestkingshotbot.com/">Visit bestkingshotbot.com</a>
-            <a class="btn btn-ghost" href="https://github.com/Bestkingshotbott/Kingshot-bot-best">GitHub Source Hub</a>
+            <a class="btn btn-gold" href="https://bestkingshotbot.com/download">Download <span data-ver>v3.40</span> · Free Trial</a>
+            <a class="btn btn-ghost" href="https://stats.bestkingshotbot.com/">Open Free Stats</a>
+            <a class="btn btn-ghost" href="https://bestkingshotbot.com/">bestkingshotbot.com</a>
           </div>
           <div class="langs">
             <span>Official site languages:</span>
             <a href="https://bestkingshotbot.com/">English</a>
             <a href="https://bestkingshotbot.com/de/">Deutsch</a>
             <a href="https://bestkingshotbot.com/tr/">Türkçe</a>
+          </div>
+          <div class="stats-widget">
+            <a class="stats-label" href="https://stats.bestkingshotbot.com/" target="_blank" rel="noopener">New Free Service · One Complete Package</a>
+            <a class="kr-card" style="padding:0;background:none;border:0;box-shadow:none;" href="https://stats.bestkingshotbot.com/" target="_blank" rel="noopener" aria-label="Open Kingshot Kingdom Database Live Stats">
+              <img src="assets/kingdom-report.svg" alt="Kingshot Kingdom Database Live Stats — 15,963,092 Tracked Governors, 3,206,480 Active Players, 2,677 Kingdoms" width="560" height="250">
+            </a>
           </div>
         </div>
 
@@ -624,6 +695,101 @@
       </div>
     </section>
 
+    <section class="block" id="free-stats">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Free Companion Site: Kingshot Stats &amp; Live Tools</h2>
+          <p>Best Kingshot Bot + <a href="https://stats.bestkingshotbot.com/" style="color:var(--gold-strong);text-decoration:underline;">stats.bestkingshotbot.com</a> work together as one complete package — automate your accounts on Windows while scouting 15.9M+ governors and 2,677 kingdoms live for free.</p>
+        </div>
+        <div class="tools-grid">
+          <a class="tool-card" href="https://stats.bestkingshotbot.com/" target="_blank" rel="noopener">
+            <span class="tool-badge">Live Stats</span>
+            <strong>Player Search &amp; Power Top 100</strong>
+            <p>Search governors or alliances by name or ID across all kingdoms, check transfer history, and browse global Player Power Top 100 rankings.</p>
+            <span class="tool-go">Open on Stats &rarr;</span>
+          </a>
+          <a class="tool-card" href="https://stats.bestkingshotbot.com/ancient-trial" target="_blank" rel="noopener">
+            <span class="tool-badge">Live Stats</span>
+            <strong>Ancient Trial Top 100</strong>
+            <p>Global Top 100 Ancient Trial damage rankings across tracked kingdoms, including hero lineups and troop tiers.</p>
+            <span class="tool-go">Open on Stats &rarr;</span>
+          </a>
+          <a class="tool-card" href="https://stats.bestkingshotbot.com/kingdoms" target="_blank" rel="noopener">
+            <span class="tool-badge">Live Stats</span>
+            <strong>Kingdoms Rankings &amp; History</strong>
+            <p>Browse indexed kingdoms by number, compare power and activity rankings, and inspect KvK, castle battles, and appointments.</p>
+            <span class="tool-go">Open on Stats &rarr;</span>
+          </a>
+          <a class="tool-card" href="https://stats.bestkingshotbot.com/compare" target="_blank" rel="noopener">
+            <span class="tool-badge">Live Stats</span>
+            <strong>Kingdom vs. Kingdom Compare</strong>
+            <p>Compare two Kingshot kingdoms side by side across total power, top player leaderboards, and KvK readiness.</p>
+            <span class="tool-go">Open on Stats &rarr;</span>
+          </a>
+          <a class="tool-card" href="https://stats.bestkingshotbot.com/compare/alliances" target="_blank" rel="noopener">
+            <span class="tool-badge">Live Stats</span>
+            <strong>Alliance vs. Alliance Compare</strong>
+            <p>Compare two alliances side by side by roster power, total kills, and Town Center levels.</p>
+            <span class="tool-go">Open on Stats &rarr;</span>
+          </a>
+          <a class="tool-card" href="https://stats.bestkingshotbot.com/compare/players" target="_blank" rel="noopener">
+            <span class="tool-badge">Live Stats</span>
+            <strong>Player vs. Player Compare</strong>
+            <p>Compare two governors side by side across power, battle stats, heroes, and governor gear.</p>
+            <span class="tool-go">Open on Stats &rarr;</span>
+          </a>
+          <a class="tool-card" href="https://stats.bestkingshotbot.com/compare/tyrant" target="_blank" rel="noopener">
+            <span class="tool-badge">Live Stats</span>
+            <strong>Tyrant Zone Compare</strong>
+            <p>Compare Tyrant War zone brackets, kingdom power distribution, alliances, and merge rankings.</p>
+            <span class="tool-go">Open on Stats &rarr;</span>
+          </a>
+          <a class="tool-card" href="https://stats.bestkingshotbot.com/tyrant-live" target="_blank" rel="noopener">
+            <span class="tool-badge">Live Stats</span>
+            <strong>Tyrant Palace Live Rallies</strong>
+            <p>Track live Flamedragon Tyrant Palace rallies, joiners, countdown timers, and guard holders across active groups.</p>
+            <span class="tool-go">Open on Stats &rarr;</span>
+          </a>
+          <a class="tool-card" href="https://stats.bestkingshotbot.com/map" target="_blank" rel="noopener">
+            <span class="tool-badge">Live Stats</span>
+            <strong>Live Kingdom Map</strong>
+            <p>Explore interactive live kingdom maps to inspect alliance territories and governor city positions.</p>
+            <span class="tool-go">Open on Stats &rarr;</span>
+          </a>
+          <a class="tool-card" href="https://stats.bestkingshotbot.com/locate" target="_blank" rel="noopener">
+            <span class="tool-badge">Live Stats</span>
+            <strong>City Location Finder</strong>
+            <p>Look up any Kingshot player to find their exact city coordinates on the world map live.</p>
+            <span class="tool-go">Open on Stats &rarr;</span>
+          </a>
+          <a class="tool-card" href="https://stats.bestkingshotbot.com/rally-sync" target="_blank" rel="noopener">
+            <span class="tool-badge">Live Stats</span>
+            <strong>Rally Sync Timer</strong>
+            <p>Synchronize alliance rally marches with exact start times, live countdowns, enemy rally alerts, and joiner instructions.</p>
+            <span class="tool-go">Open on Stats &rarr;</span>
+          </a>
+          <a class="tool-card" href="https://stats.bestkingshotbot.com/island" target="_blank" rel="noopener">
+            <span class="tool-badge">Live Stats</span>
+            <strong>Island Planner &amp; Templates</strong>
+            <p>Plan your Kingshot island layout with decorations, preset templates, night view, and PNG export.</p>
+            <span class="tool-go">Open on Stats &rarr;</span>
+          </a>
+          <a class="tool-card" href="https://stats.bestkingshotbot.com/tier-list" target="_blank" rel="noopener">
+            <span class="tool-badge">Live Stats</span>
+            <strong>Live Hero Meta (Top 1000)</strong>
+            <p>Browse the hero catalog alongside real hero usage rates from the top 1,000 Kingshot players.</p>
+            <span class="tool-go">Open on Stats &rarr;</span>
+          </a>
+          <a class="tool-card" href="https://stats.bestkingshotbot.com/auto-gift-code" target="_blank" rel="noopener">
+            <span class="tool-badge">Live Stats</span>
+            <strong>Web Auto Gift Code</strong>
+            <p>Find your player by name or ID and automatically redeem all active Kingshot gift codes from the browser.</p>
+            <span class="tool-go">Open on Stats &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <section class="block">
       <div class="wrap">
         <div class="sec-head">
@@ -633,19 +799,35 @@
         <div class="links-grid">
           <a class="link-card" href="https://bestkingshotbot.com/download">
             <strong>Download &amp; SHA-256</strong>
-            <span>Verified Windows installer (<span data-ver>v3.0</span>) and integrity checksum.</span>
+            <span>Verified Windows installer (<span data-ver>v3.40</span>) and integrity checksum.</span>
           </a>
           <a class="link-card" href="https://bestkingshotbot.com/kingshot-bot-comparison">
             <strong>Bot Comparison</strong>
             <span>Compare native Windows bots, emulator macros, and cloud services.</span>
           </a>
           <a class="link-card" href="https://bestkingshotbot.com/hero-tier-list">
-            <strong>Hero Tier List (Gen 1–9)</strong>
+            <strong>Hero Tier List (Gen 1–8)</strong>
             <span>Interactive Kingshot hero rankings filterable by tier and generation.</span>
           </a>
           <a class="link-card" href="https://bestkingshotbot.com/gift-codes">
             <strong>Active Gift Codes</strong>
             <span>Updated Kingshot gift codes and auto-redemption instructions.</span>
+          </a>
+          <a class="link-card" href="https://bestkingshotbot.com/bear-trap-bot">
+            <strong>Bear Trap Automation</strong>
+            <span>33 rally controls, troop ratios, hero priorities, and buff mode.</span>
+          </a>
+          <a class="link-card" href="https://bestkingshotbot.com/auto-gather-bot">
+            <strong>Auto Gather &amp; Farm</strong>
+            <span>Multi-march resource gathering, tile filtering, and safe farm loops.</span>
+          </a>
+          <a class="link-card" href="https://bestkingshotbot.com/gift-code-bot">
+            <strong>Bot Gift Code Redeem</strong>
+            <span>Bulk validate and redeem gift codes across all saved accounts.</span>
+          </a>
+          <a class="link-card" href="https://bestkingshotbot.com/vps-multi-account">
+            <strong>24/7 VPS &amp; SOCKS5</strong>
+            <span>Run multiple accounts under 256 MB RAM with isolated proxies.</span>
           </a>
           <a class="link-card" href="https://bestkingshotbot.com/setup">
             <strong>Setup Guide</strong>
@@ -656,8 +838,8 @@
             <span>Complete release timeline with anti-ban and game-patch updates.</span>
           </a>
           <a class="link-card" href="https://bestkingshotbot.com/guides">
-            <strong>All Kingshot Guides</strong>
-            <span>Bear Trap, Auto Gather, VPS setup, and multi-account strategy guides.</span>
+            <strong>All Tools &amp; Guides</strong>
+            <span>Full library of live stats tools, guides, and comparisons.</span>
           </a>
           <a class="link-card" href="https://bestkingshotbot.com/support">
             <strong>Support &amp; FAQ</strong>
@@ -668,11 +850,11 @@
         <div class="cta-box">
           <div>
             <h2>Ready to Test All 83 Modules Free?</h2>
-            <p>Start your 3-hour active free trial on Windows 10/11 — the timer only counts while you are logged in.</p>
+            <p>Start your 3-hour active free trial on Windows 10/11 — paired with free live stats on stats.bestkingshotbot.com.</p>
           </div>
           <div class="cta-row" style="margin:0;">
-            <a class="btn btn-gold" href="https://bestkingshotbot.com/download">Get Free Trial (<span data-ver>v3.0</span>)</a>
-            <a class="btn btn-ghost" href="https://github.com/Bestkingshotbott/Kingshot-bot-best">Open GitHub Repo</a>
+            <a class="btn btn-gold" href="https://bestkingshotbot.com/download">Get Free Trial (<span data-ver>v3.40</span>)</a>
+            <a class="btn btn-ghost" href="https://stats.bestkingshotbot.com/">Open Free Stats</a>
           </div>
         </div>
       </div>
@@ -681,9 +863,10 @@
 
   <footer>
     <div class="wrap foot-inner">
-      <span>Best Kingshot Bot · <span data-ver>v3.0</span> · Official GitHub Pages Hub</span>
+      <span>Best Kingshot Bot · <span data-ver>v3.40</span> · Official GitHub Pages Hub</span>
       <div class="foot-links">
         <a href="https://bestkingshotbot.com/">bestkingshotbot.com</a>
+        <a href="https://stats.bestkingshotbot.com/">stats.bestkingshotbot.com</a>
         <a href="https://github.com/Bestkingshotbott/Kingshot-bot-best">GitHub</a>
         <a href="https://www.youtube.com/@bestkingshotbot">YouTube</a>
         <a href="https://www.tiktok.com/@kingshotbot">TikTok</a>

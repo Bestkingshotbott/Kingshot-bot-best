@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 250" width="560" height="250" role="img" aria-label="Kingshot Kingdom Database Live Stats: 15,963,092 Tracked Governors, 3,206,480 Active Players, 2,677 Kingdoms, 20.1% Active Rate">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#180d18"/>
+      <stop offset="100%" stop-color="#261622"/>
+    </linearGradient>
+    <linearGradient id="bar1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e8c07d"/>
+      <stop offset="100%" stop-color="#e78ea4"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="558" height="248" rx="22" fill="url(#bg)" stroke="#e8c07d" stroke-opacity="0.28" stroke-width="1.5"/>
+
+  <text x="24" y="36" fill="#f3d2a0" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="11.5" font-weight="800" letter-spacing="1.7">KINGDOM REPORT</text>
+
+  <rect x="466" y="19" width="70" height="24" rx="12" fill="#7fcdb0" fill-opacity="0.14" stroke="#7fcdb0" stroke-opacity="0.32" stroke-width="1"/>
+  <circle cx="481" cy="31" r="3.5" fill="#7fcdb0"/>
+  <text x="491" y="35" fill="#a9e6d0" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="9.5" font-weight="800" letter-spacing="1.1">LIVE</text>
+
+  <circle cx="80" cy="112" r="46" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="11"/>
+  <circle cx="80" cy="112" r="46" fill="none" stroke="#e8c07d" stroke-width="11" stroke-linecap="round" stroke-dasharray="58.1 289.1" transform="rotate(-90 80 112)"/>
+  <text x="80" y="112" text-anchor="middle" fill="#ffffff" font-family="Bahnschrift, Segoe UI, system-ui, Arial, sans-serif" font-size="22" font-weight="700">20.1%</text>
+  <text x="80" y="128" text-anchor="middle" fill="#e6dce6" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="8.8" font-weight="700" letter-spacing="0.8">ACTIVE RATE</text>
+
+  <circle cx="160" cy="81" r="4" fill="#e8c07d"/>
+  <text x="172" y="85" fill="#dfd5e0" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="13.5">Tracked Governors</text>
+  <text x="536" y="86" text-anchor="end" fill="#ffffff" font-family="Bahnschrift, Segoe UI, system-ui, Arial, sans-serif" font-size="15.5" font-weight="700">15,963,092</text>
+
+  <circle cx="160" cy="111" r="4" fill="#e78ea4"/>
+  <text x="172" y="115" fill="#dfd5e0" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="13.5">Active Players</text>
+  <text x="536" y="116" text-anchor="end" fill="#ffffff" font-family="Bahnschrift, Segoe UI, system-ui, Arial, sans-serif" font-size="15.5" font-weight="700">3,206,480</text>
+
+  <circle cx="160" cy="141" r="4" fill="#7fcdb0"/>
+  <text x="172" y="145" fill="#dfd5e0" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="13.5">Kingdoms</text>
+  <text x="536" y="146" text-anchor="end" fill="#ffffff" font-family="Bahnschrift, Segoe UI, system-ui, Arial, sans-serif" font-size="15.5" font-weight="700">2,677</text>
+
+  <text x="24" y="194" fill="#f3edf4" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="11.5" font-weight="700">Tracked Governors</text>
+  <rect x="156" y="186" width="330" height="7" rx="3.5" fill="#ffffff" fill-opacity="0.1"/>
+  <rect x="156" y="186" width="330" height="7" rx="3.5" fill="url(#bar1)"/>
+  <text x="536" y="194" text-anchor="end" fill="#ffffff" font-family="Bahnschrift, Segoe UI, system-ui, Arial, sans-serif" font-size="12" font-weight="700">100%</text>
+
+  <text x="24" y="222" fill="#f3edf4" font-family="Segoe UI, system-ui, Arial, sans-serif" font-size="11.5" font-weight="700">Active Players</text>
+  <rect x="156" y="214" width="330" height="7" rx="3.5" fill="#ffffff" fill-opacity="0.1"/>
+  <rect x="156" y="214" width="66.3" height="7" rx="3.5" fill="#e78ea4"/>
+  <text x="536" y="222" text-anchor="end" fill="#ffffff" font-family="Bahnschrift, Segoe UI, system-ui, Arial, sans-serif" font-size="12" font-weight="700">20.1%</text>
+</svg>
