@@ -1,6 +1,6 @@
 <div align="center">
 
-# Kingshot Bot — Free Trial
+# Kingshot Bot — Free Trial - No Credit Card
 [bestkingshotbot.com](https://bestkingshotbot.com/) · [stats.bestkingshotbot.com](https://stats.bestkingshotbot.com/)
 
 **Native Windows 10/11 (x64) automation app for Kingshot — no BlueStacks, LDPlayer, or Android emulator required.**  
